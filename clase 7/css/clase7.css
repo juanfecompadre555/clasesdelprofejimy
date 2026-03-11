@@ -1,0 +1,11 @@
+.resaltar{ font-weight: bold
+    ;}
+body{
+    background-image: url(../image/abeja.png);
+    background-repeat: no-repeat;
+    background-position:right top ;
+    background-size: 200px
+    ;
+  font: italic 15px Georgia, serif;
+
+}
